@@ -1,0 +1,6 @@
+{
+  "name": "natively-gateway",
+  "private": true,
+  "description": "OpenAI-compatible relay for Natively's LiteLLM proxy setting",
+  "engines": { "node": ">=20" }
+}
